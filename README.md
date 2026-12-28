@@ -32,16 +32,47 @@ Uptime: Coffee keeps me awake
       </td>
     </tr>
   </table>
-</div>
-  <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=ULTRA-VIPER-156&theme=radical&hide_border=true" />
-  <img width="32%" src="https://github-profile-summary-cards-kayan.vercel.app/api/cards/most-commit-language?username=ULTRA-VIPER-156&theme=nord_dark" />
-</div>
+<
+
+<h3 align="center">
+  <code>$ cat /stack</code>
+</h3>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ULTRA-VIPER-156&theme=radical&hide_border=true" />
+  <img src="https://skillicons.dev/icons?i=java,js,html,css,tailwind,react,nodejs,vscode&theme=dark" />
 </div>
 
+<br />
+
+<h3 align="center">
+  <code>$ git status</code>
+</h3>
+
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=ULTRA-VIPER-156&label=Profile%20Views&color=blueviolet&style=flat" />
+  <img
+    width="57%"
+    src="https://streak-stats.demolab.com/?user=ULTRA-VIPER-156&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
+  <img
+    width="39%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ULTRA-VIPER-156&theme=tokyonight&animation=load"
+    alt="Languages"
+  />
+</div>
+
+<br />
+
+<div align="center">
+  <img
+    width="97%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ULTRA-VIPER-156&theme=tokyonight&animation=draw"
+    alt="Contribution Activity"
+  />
+</div>
+
+<br />
+
+<div align="center">
+  <code>Coffee keeps me awake.</code>
 </div>
