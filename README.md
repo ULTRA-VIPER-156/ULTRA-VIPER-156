@@ -32,7 +32,7 @@ Uptime: Coffee keeps me awake
       </td>
     </tr>
   </table>
-<
+
 
 <h3 align="center">
   <code>$ cat /stack</code>
